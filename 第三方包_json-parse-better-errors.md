@@ -1,4 +1,8 @@
-**说明：** 使用 `JSON.parse()` 如果出错会打印错误信息，`json-parse-better-errors` 号称打印更有用的错误信息，just this!!
+## 说明
+
+使用 `JSON.parse()` 如果出错会打印错误信息，`json-parse-better-errors` 号称打印更有用的错误信息，just this!!
+
+## 示例
 
 使用 `JSON.parse()` 出错打印的报错信息：
 
@@ -47,6 +51,9 @@ SyntaxError: Unexpected token g in JSON at position 0 while parsing near 'garbag
     at Function.Module._load (module.js:497:3)
     at Function.Module.runMain (module.js:693:10)
     at startup (bootstrap_node.js:191:16)
-
  */
 ```
+
+## 结论
+
+恕在下眼拙，并没有看出什么有价值的错误信息。
