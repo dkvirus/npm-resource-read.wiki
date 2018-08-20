@@ -1,0 +1,24 @@
+## 1. 继承 EventEmitter
+
+process 是 EventEmitter 的实例对象，也有 on 和 emit 方法。
+
+```
+// 监听事件
+process.on('some_event', function() { 
+    console.log('some_event 事件触发'); 
+});
+
+// 触发事件
+setTimeout(function() { 
+    process.emit('some_event'); 
+}, 3000); 
+```
+
+## 2. 全局属性
+
+- `process.platform`   查看操作系统，'win32'表示 window 系统，mac系统的输出是 'darwin'
+- `process.env`    查看系统所有环境变量 env
+- `process.pid`    node程序进程号
+- `process.getuid()`   当前运行的 process 自身进程号
+- `process.title = 'npm'`   属性用于获取或设置当前进程在 ps 命令中显示的进程名字
+- `process.argv`       命令行获取参数
