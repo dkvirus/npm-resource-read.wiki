@@ -19,7 +19,6 @@ setTimeout(function() {
 属性 | 说明
 --- | ---
 `process.platform` | 查看系统是 'win32'(windows) 还是 'darwin'(mac)
-`process.env` | 查看系统所有环境变量 env
 `process.arch` | 查看系统是 x64(64位系统) 还是 x86(32位系统)
 `process.version` | node 版本：v8.11.3
 `process.pid`| node程序进程号
@@ -43,3 +42,15 @@ $ npm logo
 ## 4. process.execPath
 
 返回 node 安装路径。
+
+## 5. process.env 
+
+查询或者设置环境变量。
+
+```
+// 查询所有环境变量
+console.log(process.env)
+
+// 设置环境变量
+process.env.HOME='/Users/dkvirus'
+```
