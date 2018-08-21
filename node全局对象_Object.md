@@ -27,3 +27,27 @@ Object.defineProperty(obj, 'name', {
 obj.name = 'dkvirus'
 console.log(obj.name)
 ```
+
+# 2. Object.getOwnPropertyDescriptor()
+
+## 说明
+
+返回对象属性的描述对象。
+
+## 示例
+
+```
+var obj = {};
+
+Object.defineProperty(obj, 'name', {
+    enumerable: true,          // name 属性是否可被枚举
+    configurable: true,        // name 属性不能被删除 delete obj.name => 会报错
+});
+
+console.log(Object.getOwnPropertyDescriptor(obj, 'name'))
+
+/**
+{ enumerable: true,
+  configurable: true }
+*/
+```
