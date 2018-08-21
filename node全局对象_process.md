@@ -22,3 +22,17 @@ setTimeout(function() {
 - `process.getuid()`   当前运行的 process 自身进程号
 - `process.title = 'npm'`   属性用于获取或设置当前进程在 ps 命令中显示的进程名字
 - `process.argv`       命令行获取参数
+
+## 3. process.argv
+
+输出命令行参数，返回值是一个数组，第一个值为 node 安装路径，第二个值为命令脚本路径，之后才是传递的参数。
+
+```
+$ npm logo 
+```
+
+```
+[ '/Users/dkvirus/.nvm/versions/node/v8.11.3/bin/node',
+  '/Users/dkvirus/.nvm/versions/node/v8.11.3/bin/npm',
+  'logo' ]
+```
