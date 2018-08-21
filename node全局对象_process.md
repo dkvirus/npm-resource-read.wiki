@@ -18,8 +18,9 @@ setTimeout(function() {
 
 属性 | 说明
 --- | ---
-`process.platform` | 查看操作系统，'win32'表示 window 系统，mac系统的输出是 'darwin'
+`process.platform` | 查看系统是 'win32'(windows) 还是 'darwin'(mac)
 `process.env` | 查看系统所有环境变量 env
+`process.arch` | 查看系统是 x64(64位系统) 还是 x86(32位系统)
 `process.version` | node 版本：v8.11.3
 `process.pid`| node程序进程号
 `process.getuid()` | 当前运行的 process 自身进程号
