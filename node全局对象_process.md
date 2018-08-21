@@ -36,3 +36,7 @@ $ npm logo
   '/Users/dkvirus/.nvm/versions/node/v8.11.3/bin/npm',
   'logo' ]
 ```
+
+## 4. process.execPath
+
+返回 node 安装路径。
