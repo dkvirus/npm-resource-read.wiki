@@ -54,3 +54,7 @@ console.log(process.env)
 // 设置环境变量
 process.env.HOME='/Users/dkvirus'
 ```
+
+## 6. process.exitCode
+
+当进程正常结束，或通过process.exit()结束但未传递参数时，此数值标识进程结束的状态码。
