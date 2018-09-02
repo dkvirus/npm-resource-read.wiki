@@ -58,3 +58,56 @@ process.env.HOME='/Users/dkvirus'
 ## 6. process.exitCode
 
 当进程正常结束，或通过process.exit()结束但未传递参数时，此数值标识进程结束的状态码。
+
+## 7. `uncaughtException` 事件
+
+nonexistentFunc 方法为定义，运行会报错 undefined，阻断程序继续运行。
+
+```
+nonexistentFunc();
+console.log('这里不会运行。');
+
+$ node process.js
+/Users/dkvirus/Documents/npm-test/test/process.js:23
+nonexistentFunc();
+^
+
+ReferenceError: nonexistentFunc is not defined
+    at Object.<anonymous> (/Users/dkvirus/Documents/npm-test/test/process.js:23:1)
+    at Module._compile (module.js:652:30)
+    at Object.Module._extensions..js (module.js:663:10)
+    at Module.load (module.js:565:32)
+    at tryModuleLoad (module.js:505:12)
+    at Function.Module._load (module.js:497:3)
+    at Function.Module.runMain (module.js:693:10)
+    at startup (bootstrap_node.js:191:16)
+    at bootstrap_node.js:612:3
+```
+
+使用 `uncaughtException` 可以处理未定义的错误。
+
+```
+var fs = require('fs')
+process.on('uncaughtException', (err) => {
+    fs.writeSync(1, `捕获到异常：${err}\n`);
+});
+  
+setTimeout(() => {
+    console.log('这里仍然会运行。');
+}, 500);
+
+// 故意调用一个不存在的函数，应用会抛出未捕获的异常。
+nonexistentFunc();
+console.log('这里不会运行。');
+
+$  node process.js
+捕获到异常：ReferenceError: nonexistentFunc is not defined
+这里仍然会运行。
+```
+
+
+
+
+
+
+
