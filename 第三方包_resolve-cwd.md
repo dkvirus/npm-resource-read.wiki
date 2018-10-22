@@ -1,14 +1,8 @@
-# 一、安装
+# 说明
 
-第三方模块，使用前先安装。
+获取模块的绝对路径。第三方模块，使用前先安装：`$ npm install resolve-cwd`
 
-```
-$ npm install resolve-cwd
-```
-
-# 二、使用
-
-获取模块的绝对路径。
+# 示例
 
 ```
 const resolveCwd = require('resolve-cwd');
