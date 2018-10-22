@@ -105,6 +105,11 @@ $  node process.js
 这里仍然会运行。
 ```
 
+## 8. process.cwd() 与 __dirname
+
+- `process.cwd()` 运行目录；
+- `__dirname` 脚本所在目录。
+
 
 
 
