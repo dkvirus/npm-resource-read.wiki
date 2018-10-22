@@ -107,8 +107,11 @@ $  node process.js
 
 ## 8. process.cwd() 与 __dirname
 
-- `process.cwd()` 运行目录；
-- `__dirname` 脚本所在目录。
+`src > $ node test/index.js`。
+
+- `process.cwd()` 运行目录：`/src/`；
+- `__dirname` 脚本所在目录：`/src/test`；
+- `__filename` 脚本文件绝对路径：`/src/test/index.js`。
 
 
 
