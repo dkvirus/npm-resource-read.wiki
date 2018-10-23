@@ -20,7 +20,6 @@ setTimeout(function() {
 --- | ---
 `process.platform` | 查看系统是 'win32'(windows) 还是 'darwin'(mac)
 `process.arch` | 查看系统是 x64(64位系统) 还是 x86(32位系统)
-`process.version` | node 版本：v8.11.3
 `process.pid`| node程序进程号
 `process.getuid()` | 当前运行的 process 自身进程号
 `process.title = 'npm'` | 属性用于获取或设置当前进程在 ps 命令中显示的进程名字
@@ -105,7 +104,7 @@ $  node process.js
 这里仍然会运行。
 ```
 
-## 8. process.cwd() 与 __dirname
+## 8. process.cwd()、__dirname 与 __filename
 
 `src > $ node test/index.js`。
 
@@ -113,7 +112,30 @@ $  node process.js
 - `__dirname` 脚本所在目录：`/src/test`；
 - `__filename` 脚本文件绝对路径：`/src/test/index.js`。
 
+## 9. process.version 与 process.versions
 
+单数形式 version 只能获得 node 版本号，但不是语义化版本号（前面多个v），复数形式可以获得 nodejs 相关的一些东东的版本，符合语义化版本。
+
+```
+process.version   
+# 'v8.11.3'
+
+process.versions
+# { http_parser: '2.8.0',
+  node: '8.11.3',
+  v8: '6.2.414.54',
+  uv: '1.19.1',
+  zlib: '1.2.11',
+  ares: '1.10.1-DEV',
+  modules: '57',
+  nghttp2: '1.32.0',
+  napi: '3',
+  openssl: '1.0.2o',
+  icu: '60.1',
+  unicode: '10.0',
+  cldr: '32.0',
+  tz: '2017c' }
+```
 
 
 
