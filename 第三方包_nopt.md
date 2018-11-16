@@ -62,7 +62,7 @@ var shortHands = {
     "f": ["--file"]
 }
 
-var parsed = nopt(knownOpt, shortHands)
+var parsed = nopt(knownOpts, shortHands)
 console.log(parsed)
 ```
 
