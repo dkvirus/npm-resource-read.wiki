@@ -19,9 +19,9 @@
 - cross-spawn.md
 - debug.md
 - gauge.md
-- [glob](./第三方包_glob.md)
+- [glob](./第三方包_glob)
 - graceful-process.md
-- [http-proxy-middleware](./第三方包_http-proxy-middleware.md)
+- [http-proxy-middleware](./第三方包_http-proxy-middleware)
 第三方包_http-proxy.md
 第三方包_ip.md
 第三方包_is-plain-object.md
