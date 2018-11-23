@@ -21,7 +21,7 @@
 - gauge.md
 - glob.md
 - graceful-process.md
-第三方包_http-proxy-middleware.md
+- [http-proxy-middleware](第三方包_http-proxy-middleware.md)
 第三方包_http-proxy.md
 第三方包_ip.md
 第三方包_is-plain-object.md
