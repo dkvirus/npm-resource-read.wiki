@@ -22,7 +22,7 @@
 - [glob](./第三方包_glob)
 - graceful-process.md
 - [http-proxy-middleware](./第三方包_http-proxy-middleware)
-第三方包_http-proxy.md
+- [http-proxy](第三方包_http-proxy)
 第三方包_ip.md
 第三方包_is-plain-object.md
 第三方包_json-parse-better-errors.md
