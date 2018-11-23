@@ -1,8 +1,8 @@
 ## node 全局对象
 
-- Object.md
-- process.md
-- require.md
+- [Object](node全局对象_Object)
+- [process](node全局对象_process)
+- [require](node全局对象_require)
 
 ## 原生包
 
@@ -27,7 +27,7 @@
 - [is-plain-object](第三方包_is-plain-object)
 - [json-parse-better-errors](第三方包_json-parse-better-errors)
 - [lazy-property](第三方包_lazy-property)
-- [lodash.escaperegexp](第三方包_lodash.escaperegexp）
+- [lodash.escaperegexp](第三方包_lodash.escaperegexp)
 - [nopt](第三方包_nopt)
 - [npmlog](第三方包_npmlog)
 - [osenv](第三方包_osenv)
