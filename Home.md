@@ -42,3 +42,5 @@
 - [uuid](第三方包_uuid)
 - [which](第三方包_which)
 - [yargs](第三方包_yargs)
+- [update-notifier](第三方包_update-notifier)
+- [got](第三方包_got)
